@@ -51,8 +51,9 @@ const Component = () => {
 };
 ```
 
-# [Document](docs/index.md)
-Go to [Document](docs/index.md)
+# [Document](https://github.com/Su-Yong/use-request/wiki)
+* [English](https://github.com/Su-Yong/use-request/wiki/Home)
+* [한국어](https://github.com/Su-Yong/use-request/wiki/Home(ko))
 
 # [Contributors](https://github.com/Su-Yong/use-request/contributors)
 |[Su-Yong](https://github.com/Su-Yong)|
